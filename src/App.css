@@ -1,0 +1,23 @@
+:root{
+  --background-color: #0e0e0e;
+  --text-color: white;
+  --button-color: #00adfd;
+}
+@font-face {
+  font-family: "MyFont";
+  src: url("./fonts/Lalezar-Regular.ttf") format("ttf");
+}
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  color: var(--text-color);
+  text-decoration: none;
+  font-family: "MyFont", sans-serif;
+}
+body{
+  background-color: var(--background-color);
+}
+*::-webkit-scrollbar{
+  display: none;
+}
